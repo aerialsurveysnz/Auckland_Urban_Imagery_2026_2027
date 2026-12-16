@@ -1,0 +1,31 @@
+{
+    "type": "FeatureCollection",
+    "name": "Auckland_Urban_Imagery_2026_2027 - Imagery_Centres",
+    "crs": {
+        "type": "name",
+        "properties": {
+            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+        }
+    },
+    "xy_coordinate_resolution": 1e-15,
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "Project": "PGRM3378",
+                "Company_Name": "Auckland Council",
+                "SN_No": "SN14572",
+                "Survey_Typ": "Imagery",
+                "Proj_Name": "Auckland urban 2026/27 aerial imagery",
+                "OrthoGSD_m": 0.075
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    174.772601729921973,
+                    -36.897321648561686
+                ]
+            }
+        }
+    ]
+}
